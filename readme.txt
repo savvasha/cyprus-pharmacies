@@ -5,7 +5,7 @@ Tags: Cyprus, pharmacy, pharmacies, greek, night
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 
 Show all-night today and tomorrow pharmacies of Cyprus
 
@@ -108,6 +108,11 @@ An alternative API that serves the same schedule. It is used only if an administ
 1.  The all-night pharmacies of Paphos for 4th and 5th of January
 
 == Changelog ==
+
+= 1.3.1 =
+
+* Fix: `uninstall.php` was missing from the 1.3.0 package, so deleting the plugin left its settings, including any saved API credentials, in the database. The file is now included.
+* Tested up to WordPress 7.2
 
 = 1.3.0 =
 
